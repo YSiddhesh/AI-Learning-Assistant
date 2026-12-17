@@ -55,7 +55,6 @@ Users can also choose another subject or exit the conversation.
 | Botpress | Chatbot development platform |
 | Workflow Builder | Designing conversation flows |
 | Multiple Choice | Subject selection |
-| Raw Input | Collecting user input, where implemented |
 | Botpress Emulator | Testing chatbot conversations |
 
 ### 8. System Workflow
@@ -64,15 +63,12 @@ The chatbot follows this basic workflow:
 
 Start → Welcome Message → Subject Selection → Subject Information → Choose Another Subject / Exit → End
 
-### 9. Application Screenshots
+### 9. Project Repository
 
-Screenshots demonstrating the chatbot workflow and its conversations are included in the `Screenshots` folder.
+Git link - **https://github.com/YSiddhesh/AI-Learning-Assistant/**
+Botpress link - **https://cdn.botpress.cloud/webchat/v3.7/shareable.html?configUrl=https://files.bpcontent.cloud/2026/12/16/18/20261216182912-K33ZH6BJ.json**
 
-### 10. Project Repository
-
-GitHub Repository: **[Insert your GitHub repository link here]**
-
-### 11. Future Scope
+### 10. Future Scope
 
 The project can be improved in the future by adding:
 
@@ -83,7 +79,7 @@ The project can be improved in the future by adding:
 - Support for multiple languages.
 - Voice-based interaction.
 
-### 12. Conclusion
+### 11. Conclusion
 
 The AI Learning Assistant demonstrates how chatbot technology can be used to support educational activities. It provides a simple and interactive platform for students to explore different subjects.
 
